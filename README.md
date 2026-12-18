@@ -87,22 +87,22 @@ Performed SQL analysis to answer key business questions.
 ## SQL Project Screenshots
 
 ### 1. Database Setup
-![Database Setup](screenshots/01_database_setup.png)
+![Database Setup](01_database_setup.png)
 
 ### 2. Data Validation
-![Data Validation](screenshots/02_data_validation.png)
+![Data Validation](02_data_validation.png)
 
 ### 3. Order Status Analysis
-![Order Status Analysis](screenshots/03_order_status_analysis.png)
+![Order Status Analysis](03_order_status_analysis.png)
 
 ### 4. Monthly Revenue Analysis
-![Monthly Revenue Analysis](screenshots/04_monthly_revenue.png)
+![Monthly Revenue Analysis](04_monthly_revenue.png)
 
 ### 5. Category Analysis
-![Category Analysis](screenshots/05_category_analysis.png)
+![Category Analysis](05_category_analysis.png)
 
 ### 6. Customer RFM Segmentation
-![Customer RFM](screenshots/06_customer_rfm.png)
+![Customer RFM](06_customer_rfm.png)
 
 ### 7. Seller Performance Analysis
 ![Seller Performance](07_seller_performance.png)
